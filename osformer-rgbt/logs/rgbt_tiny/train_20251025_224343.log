@@ -1,0 +1,26 @@
+2025-10-25 22:43:43,446 - INFO - Starting training with config: ./configs/rgbt_tiny_config.yaml
+2025-10-25 22:43:43,446 - INFO - Building datasets...
+2025-10-25 22:43:47,907 - INFO - Train dataset: 8384 samples
+2025-10-25 22:43:47,907 - INFO - Val dataset: 12230 samples
+2025-10-25 22:43:47,907 - INFO - Building model...
+2025-10-25 22:43:48,658 - INFO - Model parameters: 28,931,413 total, 28,931,413 trainable
+2025-10-25 22:43:49,950 - INFO - TensorBoard logs will be saved to: ./runs/rgbt_tiny
+2025-10-25 22:43:49,950 - INFO - Early stopping enabled with patience=25
+2025-10-25 22:43:49,950 - INFO - Model selection metric: map50 (mode: max)
+2025-10-25 22:43:49,950 - INFO - ============================================================
+2025-10-25 22:43:49,950 - INFO - 📥 LOADING CHECKPOINT
+2025-10-25 22:43:49,950 - INFO - ============================================================
+2025-10-25 22:43:50,249 - INFO - ✅ Model weights loaded
+2025-10-25 22:43:50,251 - INFO - ✅ Optimizer and scheduler loaded
+2025-10-25 22:43:50,251 - INFO - ✅ Will resume from epoch 20
+2025-10-25 22:43:50,251 - INFO - ✅ Best metric loaded: map50=0.0854 (epoch 19)
+2025-10-25 22:43:50,251 - INFO - 📊 Checkpoint Info:
+2025-10-25 22:43:50,251 - INFO -   Checkpoint file:  ./checkpoints/rgbt_tiny/best_model.pth
+2025-10-25 22:43:50,251 - INFO -   Saved epoch:      19
+2025-10-25 22:43:50,251 - INFO -   Resume from:      Epoch 20
+2025-10-25 22:43:50,252 - INFO -   Best metric:      map50=0.0854 (Epoch 19)
+2025-10-25 22:43:50,252 - INFO -   Last val mAP50:   0.0854
+2025-10-25 22:43:50,252 - INFO -   Last val loss:    1.9751
+2025-10-25 22:43:50,252 - INFO - ============================================================
+2025-10-25 22:43:50,252 - INFO - Starting training...
+2025-10-25 22:43:50,252 - INFO - Epoch 20/100

@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Read(//home/a7532/dataset/RGBT-Tiny/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
